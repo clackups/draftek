@@ -19,4 +19,4 @@ As SH1.0-10p cable hasn't arrived yet, I'm using this temporary connection to th
 
 ## Test results
 
-[Demo video with Draftling version 1.0.36](https://www.youtube.com/watch?v=dZ4EKycNC7I)
+[Typing test video with Draftling version 1.0.36](https://www.youtube.com/watch?v=dZ4EKycNC7I)
