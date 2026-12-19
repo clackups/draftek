@@ -1,4 +1,7 @@
 # Experiment #001
+
+The Waveshare 7.5" HAT V2 is the same 800x480 UC8179 panel type as the reTerminal E1001 and the TRMNL kit.
+
 ## BOM
 * [Waveshare 7.5inch e-Paper HAT v2](https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual)
 * [WEMOS LOLIN S3 Pro](https://www.wemos.cc/en/latest/s3/s3_pro.html)
