@@ -9,3 +9,5 @@
 * DC: 7
 * CS: 15
 * BUSY: 16
+## Testing
+[Typing video, using Draftling firmware 1.0.36](https://www.youtube.com/watch?v=Gp15XPyp-K8)
