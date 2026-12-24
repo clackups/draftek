@@ -29,21 +29,19 @@ GND   ------------------+------------------- VSS (GND)
 ```
 The following shhema qith two transistors provides up to 3V on LEDA:
 ```
-3.3V ----+-------------- E
-         |
-       [10k]             BC327 (PNP)
-         |
-         +-------------- B
-         |               C ----------> LEDA (module pin 5)
-         |
-      [470 ohm]
-         |
-         C
+3.3V ---------------+-------------- E
+                    |
+                  [10k]             BC327 (PNP)
+                    |
+                    +-------------- B
+                    |               C ----------> LEDA (module pin 5)
+                    |
+                 [470 ohm]
+                    |
+                    C
 GPIO4 --[4.7k]--+-- B    BC337 (NPN)
                 |   E
              [100k] |
                 |   |
-               GND GND
-
-Module GND (VSS) ------------ GND
+GND   ----------+---+------------------ VSS (GND)
 ```
