@@ -7,21 +7,21 @@
 ## Wiring
 
 Display 1:
-* Pin 9 (TE): GPIO 4
-* Pin 10 (RES): GPIO 5
-* Pin 11 (D/C): GPIO 6
-* Pin 12 (CS): GPIO 7
-* Pin 13 (SCLK) : GPIO 15
-* Pin 14 (SDI): GPIO 16
+* Pin 9 (TE): GPIO 15
+* Pin 10 (RES): GPIO 4
+* Pin 11 (D/C): GPIO 5
+* Pin 12 (CS): GPIO 16
+* Pin 13 (SCLK) : GPIO 6
+* Pin 14 (SDI): GPIO 7
 * Pin 15 (IOVCC): +3.3V
 * Pin 17 (GND): GND
 
 Display 2:
 * Pin 9 (TE): GPIO 17
-* Pin 10 (RES): GPIO 5
-* Pin 11 (D/C): GPIO 6
+* Pin 10 (RES): GPIO 4
+* Pin 11 (D/C): GPIO 5
 * Pin 12 (CS): GPIO 18
-* Pin 13 (SCLK) : GPIO 15
-* Pin 14 (SDI): GPIO 16
+* Pin 13 (SCLK) : GPIO 6
+* Pin 14 (SDI): GPIO 7
 * Pin 15 (IOVCC): +3.3V
 * Pin 17 (GND): GND
