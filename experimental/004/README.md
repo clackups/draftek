@@ -14,6 +14,7 @@ Display 1:
 * Pin 13 (SCLK) : GPIO 6
 * Pin 14 (SDI): GPIO 7
 * Pin 15 (IOVCC): +3.3V
+* Pin 16 (VCI):  +3.3V
 * Pin 17 (GND): GND
 
 Display 2:
@@ -24,4 +25,5 @@ Display 2:
 * Pin 13 (SCLK) : GPIO 6
 * Pin 14 (SDI): GPIO 7
 * Pin 15 (IOVCC): +3.3V
+* Pin 16 (VCI):  +3.3V
 * Pin 17 (GND): GND
