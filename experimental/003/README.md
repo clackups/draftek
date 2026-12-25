@@ -31,3 +31,5 @@ GPIO4 --[4.7k]--+-- B    BC337 (NPN)
                 |   |
 GND   ----------+---+------------------ VSS (GND)
 ```
+## Testing
+[A short review video](https://youtu.be/lA2FxK6j8Cg)
