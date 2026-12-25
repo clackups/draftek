@@ -27,7 +27,7 @@ GPIO4 ----[ 100 ohm ]---+--- B (2)  BC337
                         |
 GND   ------------------+------------------- VSS (GND)
 ```
-The following shhema qith two transistors provides up to 3V on LEDA:
+The following shhema with two transistors provides up to 3V on LEDA:
 ```
 3.3V ---------------+-------------- E
                     |
