@@ -1,13 +1,23 @@
 # Experiment 004: two monochrome TFT displays
 ## BOM
-* Two YDP420H001-V3 4.2-inch full-reflection TFT monochrome displays, ST7306 driver IC, 24-pin SPI interface  https://www.aliexpress.us/item/3256811928276779.html
-* * [WEMOS LOLIN S3 Pro](https://www.wemos.cc/en/latest/s3/s3_pro.html)
+* Two YDP420H001-V3 4.2-inch 300x400 full-reflection TFT monochrome displays, ST7306 driver IC, 24-pin SPI interface  https://www.aliexpress.us/item/3256811928276779.html
+* [WEMOS LOLIN S3 Pro](https://www.wemos.cc/en/latest/s3/s3_pro.html)
 ## Wiring
-* Pin 5 (LEDA): transistor or MOSFET driven by GPIO 4
-* Pin 6 (VSS): Ground
-* Pin 7 (VDD): +3.3V power
-* Pin 8 (RS/SCL): GPIO 5
-* Pin 9 (RST): GPIO 6
-* Pin 10 (CS): GPIO 7
-* Pin 17 (D1, RS) : GPIO 15
-* Pin 18 (D0, SDA): GPIO 16
+Display 1:
+* Pin 9 (TE): GPIO 4
+* Pin 10 (RES): GPIO 5
+* Pin 11 (D/C): GPIO 6
+* Pin 12 (CS): GPIO 7
+* Pin 13 (SCLK) : GPIO 15
+* Pin 14 (SDI): GPIO 16
+* Pin 15 (IOVCC): +3.3V
+* Pin 17 (GND): GND
+Display 2:
+* Pin 9 (TE): GPIO 17
+* Pin 10 (RES): GPIO 5
+* Pin 11 (D/C): GPIO 6
+* Pin 12 (CS): GPIO 18
+* Pin 13 (SCLK) : GPIO 15
+* Pin 14 (SDI): GPIO 16
+* Pin 15 (IOVCC): +3.3V
+* Pin 17 (GND): GND
