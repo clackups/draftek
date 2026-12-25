@@ -12,22 +12,8 @@
 * Pin 17 (D1, RS) : GPIO 15
 * Pin 18 (D0, SDA): GPIO 16
 
-LEDA input can drive up to 200mA, so it cannot be connected directly to the GPIO. The following schema with single BC337 transistor supplies up to 2.6V on LEDA pin.
-
-```
-LOLIN S3 Pro                                 JLX384160G module
-
-3.3V  -----------------------+
-                             |
-                             C (1)
-GPIO4 ----[ 100 ohm ]---+--- B (2)  BC337
-                        |    E (3)
-                     [100k]  |
-                        |    +-------------- LEDA (pin 5)
-                        |
-GND   ------------------+------------------- VSS (GND)
-```
-The following shhema with two transistors provides up to 3V on LEDA:
+LEDA input can drive up to 200mA, so it cannot be connected directly to the GPIO. 
+The following shema with two transistors provides up to 3V on LEDA:
 ```
 3.3V ---------------+-------------- E
                     |
