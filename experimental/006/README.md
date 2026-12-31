@@ -14,3 +14,11 @@
 * IO2: 16
 * IO3: 17
 * TE: 18
+
+## Testing
+
+It works, but the maximum real resolution on SPI2HDMI module is 640x480. The 1280×720 mode works with 2x upscaling only, even that the module has enough RAM for higher resolution.
+
+With one of the tested displays the module worked very slowly for some reason.
+
+All in all, not recommended for new builds. 
