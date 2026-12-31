@@ -13,6 +13,7 @@ keyboard. The folders have the parts, the wiring and the videos.
 | [003](003) | 5.1" LCD with 4 grey levels and a backlight, 384x160 (ST7586S) | Works. The backlight needs a transistor switch: it takes more current than a GPIO pin can deliver. [Video](https://youtu.be/lA2FxK6j8Cg) |
 | [004](004) | Two 4.2" reflective LCDs, 400x300 each (ST7306) | Works, with one document on each display. The panel voltages and the refresh rate had to be tuned to stop flicker. |
 | [005](005) | GooDisplay 5.76" e-paper, 920x680 (SSD2677) | Works, with a fast refresh tuned for typing. [Video](https://www.youtube.com/watch?v=oarf9b0Gfss) |
+| [006](006) | HDMI monitor through a Sipeed SPI2HDMI module, 640x480 | Works, but not recommended for new builds. 640x480 is the highest real resolution: in 1280x720 the module only doubles a 640x360 picture. It was very slow with one of the tested displays. |
 
 ## What we learned about the LOLIN S3 Pro
 
